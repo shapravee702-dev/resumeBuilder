@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<style>
+
+body{
+background:#111;
+color:#0f0;
+font-family:monospace;
+padding:40px;
+}
+
+.tag{
+background:#222;
+padding:5px 10px;
+margin:5px;
+display:inline-block;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h1>{{data.name}}</h1>
+<p>{{data.email}} | {{data.phone}}</p>
+
+<h2>Technical Skills</h2>
+
+{% for skill in data.skills.split(",") %}
+<span class="tag">{{skill}}</span>
+{% endfor %}
+
+<h2>Projects</h2>
+<p>{{data.projects}}</p>
+
+<h2>Tools</h2>
+<p>{{data.tools}}</p>
+
+<h2>Experience</h2>
+<p>{{data.experience}}</p>
+
+<h2>GitHub / Portfolio</h2>
+<p>{{data.github}}</p>
+
+<hr>
+
+<h3>Resume Score: {{score}}%</h3>
+
+<ul>
+{% for s in suggestions %}
+<li>{{s}}</li>
+{% endfor %}
+</ul>
+
+</body>
+</html>

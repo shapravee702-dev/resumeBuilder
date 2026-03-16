@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<style>
+
+body{
+font-family:Arial;
+margin:40px;
+}
+
+.timeline{
+border-left:3px solid #3498db;
+padding-left:20px;
+}
+
+.point{
+margin-bottom:20px;
+}
+
+h1{
+font-size:36px;
+color:#3498db;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h1>{{data.name}}</h1>
+<h3>{{data.role}}</h3>
+
+<h2>Career Timeline</h2>
+
+<div class="timeline">
+
+<div class="point">
+<h3>Education</h3>
+<p>{{data.education}}</p>
+</div>
+
+<div class="point">
+<h3>Experience</h3>
+<p>{{data.experience}}</p>
+</div>
+
+<div class="point">
+<h3>Projects</h3>
+<p>{{data.projects}}</p>
+</div>
+
+</div>
+
+<h2>Skills</h2>
+<p>{{data.skills}}</p>
+
+<h2>Certifications</h2>
+<p>{{data.certifications}}</p>
+
+<h3>Resume Score: {{score}}%</h3>
+
+<ul>
+{% for s in suggestions %}
+<li>{{s}}</li>
+{% endfor %}
+</ul>
+
+</body>
+</html>

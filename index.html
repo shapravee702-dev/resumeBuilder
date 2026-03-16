@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>AI Resume Builder</title>
+
+<style>
+
+body{
+font-family: Arial;
+background:#f4f4f4;
+margin:0;
+padding:0;
+}
+
+.container{
+width:70%;
+margin:auto;
+background:white;
+padding:30px;
+margin-top:40px;
+box-shadow:0px 0px 10px rgba(0,0,0,0.2);
+}
+
+h1{
+text-align:center;
+color:#333;
+}
+
+input, textarea, select{
+
+width:100%;
+padding:10px;
+margin:8px 0;
+border:1px solid #ccc;
+border-radius:5px;
+
+}
+
+button{
+
+background:#007BFF;
+color:white;
+padding:12px;
+border:none;
+width:100%;
+font-size:16px;
+border-radius:5px;
+cursor:pointer;
+
+}
+
+button:hover{
+
+background:#0056b3;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>AI Resume Builder</h1>
+
+<form action="/generate" method="POST">
+
+<label>Full Name</label>
+<input type="text" name="name" required>
+
+<label>Email</label>
+<input type="email" name="email" required>
+
+<label>Phone</label>
+<input type="text" name="phone" required>
+
+<label>Desired Role</label>
+<input type="text" name="role">
+
+<label>Career Objective</label>
+<textarea name="objective"></textarea>
+
+<label>Education</label>
+<textarea name="education"></textarea>
+
+<label>Skills (comma separated)</label>
+<textarea name="skills" placeholder="Python, Java, HTML"></textarea>
+
+<label>Projects</label>
+<textarea name="projects"></textarea>
+
+<label>Experience</label>
+<textarea name="experience"></textarea>
+
+<label>Certifications</label>
+<textarea name="certifications"></textarea>
+
+<label>Languages Known</label>
+<textarea name="languages"></textarea>
+
+<label>Tools & Technologies</label>
+<textarea name="tools"></textarea>
+
+<label>Hobbies</label>
+<textarea name="hobbies"></textarea>
+
+<label>GitHub Profile</label>
+<input type="text" name="github" placeholder="https://github.com/username">
+<label>Job Description (Optional)</label>
+<textarea name="job_description" placeholder="Paste the job description you are applying for..."></textarea>
+
+<label>Select Resume Template</label>
+
+<select name="template">
+
+<option value="harvard">Harvard (Classic)</option>
+<option value="minimalist">Modern Minimalist</option>
+<option value="sidebar">Creative Sidebar</option>
+<option value="developer">Tech Developer</option>
+<option value="infographic">Infographic Lite</option>
+
+</select>
+
+<br><br>
+
+<button type="submit">Generate Resume</button>
+
+</form>
+
+</div>
+
+</body>
+
+</html>

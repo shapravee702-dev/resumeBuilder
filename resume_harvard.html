@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+
+body{
+font-family: Georgia, serif;
+margin:40px;
+line-height:1.6;
+}
+
+h1{
+font-size:32px;
+text-transform:uppercase;
+}
+
+h2{
+border-bottom:2px solid black;
+padding-bottom:5px;
+margin-top:30px;
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>{{data.name}}</h1>
+<p>{{data.email}} | {{data.phone}}</p>
+
+<h2>Career Objective</h2>
+<p>{{data.objective}}</p>
+
+<h2>Education</h2>
+<p>{{data.education}}</p>
+
+<h2>Experience</h2>
+<p>{{data.experience}}</p>
+
+<h2>Projects</h2>
+<p>{{data.projects}}</p>
+
+<h2>Skills</h2>
+<p>{{data.skills}}</p>
+
+<h2>Certifications</h2>
+<p>{{data.certifications}}</p>
+
+<hr>
+
+<h3>Resume Score: {{score}}%</h3>
+
+<ul>
+{% for s in suggestions %}
+<li>{{s}}</li>
+{% endfor %}
+</ul>
+
+</body>
+</html>

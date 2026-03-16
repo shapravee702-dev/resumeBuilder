@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+font-family:'Roboto',sans-serif;
+margin:40px;
+background:#f7f7f7;
+}
+
+.container{
+background:white;
+padding:40px;
+border-radius:8px;
+}
+
+h1{
+color:#1e3a8a;
+}
+
+.section{
+margin-top:20px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>{{data.name}}</h1>
+<h3>{{data.role}}</h3>
+
+<div class="section">
+<h2>Objective</h2>
+<p>{{data.objective}}</p>
+</div>
+
+<div class="section">
+<h2>Skills</h2>
+<p>{{data.skills}}</p>
+</div>
+
+<div class="section">
+<h2>Projects</h2>
+<p>{{data.projects}}</p>
+</div>
+
+<div class="section">
+<h2>Experience</h2>
+<p>{{data.experience}}</p>
+</div>
+
+<h3>Resume Score: {{score}}%</h3>
+
+<ul>
+{% for s in suggestions %}
+<li>{{s}}</li>
+{% endfor %}
+</ul>
+
+</div>
+
+</body>
+</html>

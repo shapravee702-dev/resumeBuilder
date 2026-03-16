@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial;
+}
+
+.container{
+display:flex;
+}
+
+.sidebar{
+width:30%;
+background:#2c3e50;
+color:white;
+padding:30px;
+}
+
+.main{
+width:70%;
+padding:40px;
+}
+
+.skill{
+background:white;
+color:black;
+padding:5px;
+margin:5px 0;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="sidebar">
+
+<h2>{{data.name}}</h2>
+
+<p>{{data.email}}</p>
+<p>{{data.phone}}</p>
+
+<h3>Skills</h3>
+<p>{{data.skills}}</p>
+
+<h3>Languages</h3>
+<p>{{data.languages}}</p>
+
+<h3>Hobbies</h3>
+<p>{{data.hobbies}}</p>
+
+</div>
+
+<div class="main">
+
+<h2>Objective</h2>
+<p>{{data.objective}}</p>
+
+<h2>Experience</h2>
+<p>{{data.experience}}</p>
+
+<h2>Projects</h2>
+<p>{{data.projects}}</p>
+
+<h2>Education</h2>
+<p>{{data.education}}</p>
+
+<h2>Certifications</h2>
+<p>{{data.certifications}}</p>
+
+<h3>Resume Score: {{score}}%</h3>
+
+<ul>
+{% for s in suggestions %}
+<li>{{s}}</li>
+{% endfor %}
+</ul>
+
+</div>
+
+</div>
+
+</body>
+</html>
